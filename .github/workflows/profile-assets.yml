@@ -42,14 +42,14 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&theme=github_dark
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=html,css,scss&hide_border=true&theme=github_dark
           path: dist/top-langs-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
       - name: Top languages (light)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide=html,css,scss&hide_border=true
           path: dist/top-langs-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
