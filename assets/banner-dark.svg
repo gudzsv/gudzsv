@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-labelledby="t d">
+  <title id="t">Serhii Hudzenko</title>
+  <desc id="d">Frontend Engineer: React, Next.js, TypeScript. Full Stack with Node.js and AWS. 11 years in software, Oracle Siebel CRM background.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4493f8"/><stop offset="1" stop-color="#f78166"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .bg { fill: #0d1117; }
+    .name { font: 700 46px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; letter-spacing: 1px; }
+    .role { font: 600 24px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: url(#g); opacity: 0; }
+    .meta { font: 400 16px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8b949e; }
+    .r1 { animation: show 12s infinite 0s; }
+    .r2 { animation: show 12s infinite 4s; }
+    .r3 { animation: show 12s infinite 8s; }
+    .bar { animation: grow 1.2s ease-out forwards; transform-origin: 60px 0; transform: scaleX(0); }
+    @keyframes show { 0% { opacity: 0; transform: translateY(8px); } 4%, 30% { opacity: 1; transform: translateY(0); } 34%, 100% { opacity: 0; transform: translateY(-8px); } }
+    @keyframes grow { to { transform: scaleX(1); } }
+    @media (prefers-reduced-motion: reduce) {
+      .r1 { animation: none; opacity: 1; } .r2, .r3 { animation: none; opacity: 0; } .bar { animation: none; transform: none; }
+    }
+  </style>
+  <rect class="bg" width="900" height="210" rx="14"/>
+  <text class="name" x="60" y="82">SERHII HUDZENKO</text>
+  <rect class="bar" x="60" y="98" width="140" height="4" rx="2" fill="url(#g)"/>
+  <text class="role r1" x="60" y="142">Frontend Engineer · React · Next.js · TypeScript</text>
+  <text class="role r2" x="60" y="142">Full Stack with Node.js and AWS</text>
+  <text class="role r3" x="60" y="142">11 years in software · Oracle Siebel CRM background</text>
+  <text class="meta" x="60" y="178">Kraków, Poland · Open to remote · B2B or employment</text>
+</svg>
