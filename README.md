@@ -4,6 +4,12 @@
   <img alt="Serhii Hudzenko. Frontend Engineer: React, Next.js, TypeScript. Full Stack with Node.js and AWS. 11 years in software, Oracle Siebel CRM background." src="assets/banner-light.svg" width="100%">
 </picture>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/serhii-hudzenko"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-serhii--hudzenko-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://t.me/gudzsv"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-gudzsv-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
+  <img alt="Open to remote" src="https://img.shields.io/badge/Open%20to-remote%20roles-2EA043?style=flat-square">
+</p>
+
 ## About me
 
 I'm a Frontend Engineer with 11 years in software development. Today I work with React, Next.js and TypeScript and build production web apps end to end, from architecture to deployment.
@@ -13,29 +19,45 @@ I'm a Frontend Engineer with 11 years in software development. Today I work with
 - **Background:** Oracle Siebel CRM developer for banks: business logic, integrations and production support.
 - **Location:** Kraków, Poland. Open to remote roles (B2B or employment).
 
-## Tech stack
+## Skills and tools
 
-<p>
-  <img src="img/frontend/react.svg" alt="React" title="React" height="36">&nbsp;
-  <img src="img/frontend/nextjs.svg" alt="Next.js" title="Next.js" height="36">&nbsp;
-  <img src="img/frontend/typescript.svg" alt="TypeScript" title="TypeScript" height="36">&nbsp;
-  <img src="img/frontend/javascript.svg" alt="JavaScript" title="JavaScript" height="36">&nbsp;
-  <img src="img/frontend/redux.svg" alt="Redux Toolkit" title="Redux Toolkit" height="36">&nbsp;
-  <img src="img/frontend/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" height="36">&nbsp;
-  <img src="img/frontend/vite.svg" alt="Vite" title="Vite" height="36">&nbsp;
-  <img src="img/backend/nodejs.svg" alt="Node.js" title="Node.js" height="36">&nbsp;
-  <img src="img/backend/express.svg" alt="Express.js" title="Express.js" height="36">&nbsp;
-  <img src="img/backend/db/mongodb.svg" alt="MongoDB" title="MongoDB" height="36">&nbsp;
-  <img src="img/backend/db/firebase.svg" alt="Firebase" title="Firebase" height="36">&nbsp;
-  <img src="img/backend/siebel.svg" alt="Oracle Siebel CRM" title="Oracle Siebel CRM" height="36">&nbsp;
-  <img src="img/frontend/figma.svg" alt="Figma" title="Figma" height="36">&nbsp;
-  <img src="img/devops/tools/github.svg" alt="GitHub" title="GitHub" height="36">
-</p>
-
-- **Frontend:** React 19, Next.js (SSR/ISR), TypeScript, JavaScript, TanStack Query / Table / Router, Redux Toolkit, Zustand, React Hook Form, Zod, Tailwind CSS, shadcn/ui, SCSS
-- **Back end and cloud:** Node.js, Express.js, REST APIs, GraphQL, MongoDB, AWS (Amplify Gen 2, AppSync, DynamoDB, Cognito, Lambda, S3)
-- **Testing and tools:** Jest, Vitest, Vite, GitHub, Figma, AI coding tools (Claude Code, agents, MCP)
-- **Enterprise:** Oracle Siebel CRM (HI 8.0 to IP26), Oracle SQL, PL/SQL, SOAP web services
+<table>
+  <tr>
+    <th width="33%">Frontend</th>
+    <th width="33%">Back end and cloud</th>
+    <th width="33%">Tools and enterprise</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="img/frontend/react.svg" alt="React" title="React" height="40">&nbsp;
+      <img src="img/frontend/nextjs.svg" alt="Next.js" title="Next.js" height="40">&nbsp;
+      <img src="img/frontend/typescript.svg" alt="TypeScript" title="TypeScript" height="40">&nbsp;
+      <img src="img/frontend/javascript.svg" alt="JavaScript" title="JavaScript" height="40"><br><br>
+      <img src="img/frontend/redux.svg" alt="Redux Toolkit" title="Redux Toolkit" height="40">&nbsp;
+      <img src="img/frontend/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" height="40">&nbsp;
+      <img src="img/frontend/html5.svg" alt="HTML5" title="HTML5" height="40">&nbsp;
+      <img src="img/frontend/css3.svg" alt="CSS3" title="CSS3" height="40">
+    </td>
+    <td align="center">
+      <img src="img/backend/nodejs.svg" alt="Node.js" title="Node.js" height="40">&nbsp;
+      <img src="img/backend/express.svg" alt="Express.js" title="Express.js" height="40">&nbsp;
+      <img src="img/backend/db/mongodb.svg" alt="MongoDB" title="MongoDB" height="40">&nbsp;
+      <img src="img/backend/db/firebase.svg" alt="Firebase" title="Firebase" height="40">
+    </td>
+    <td align="center">
+      <img src="img/frontend/vite.svg" alt="Vite" title="Vite" height="40">&nbsp;
+      <img src="img/devops/tools/github.svg" alt="GitHub" title="GitHub" height="40">&nbsp;
+      <img src="img/frontend/figma.svg" alt="Figma" title="Figma" height="40">&nbsp;
+      <img src="img/devops/tools/vscode.svg" alt="VS Code" title="VS Code" height="40"><br><br>
+      <img src="img/backend/siebel.svg" alt="Oracle Siebel CRM" title="Oracle Siebel CRM" height="40">
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><sub>React 19 · Next.js (SSR/ISR) · TypeScript · TanStack Query / Table / Router · Redux Toolkit · Zustand · React Hook Form · Zod · Tailwind CSS · shadcn/ui · SCSS</sub></td>
+    <td valign="top"><sub>Node.js · Express.js · REST APIs · GraphQL · MongoDB · AWS: Amplify Gen 2, AppSync, DynamoDB, Cognito, Lambda, S3</sub></td>
+    <td valign="top"><sub>Jest · Vitest · Vite · Figma · AI coding tools (Claude Code, agents, MCP) · Oracle Siebel CRM (HI 8.0 to IP26) · Oracle SQL · PL/SQL · SOAP</sub></td>
+  </tr>
+</table>
 
 ## Experience
 
@@ -78,16 +100,36 @@ Client code is private, so the live work is linked below. Full history: [LinkedI
 
 ## Certifications
 
-GoIT Fullstack Developer (600+ hours) · EPAM Front-End · AWS Cloud Specialization (Coursera) · TypeScript (Udemy) · Siebel CRM Developer (EGAR)
+| Certificate | Issuer | Year |
+|---|---|---|
+| Fullstack Developer (600+ hours) | GoIT | 2024 |
+| Front-End | EPAM Systems | 2024 |
+| Starting Your Career with AWS Cloud Specialization | Coursera | 2024 |
+| TypeScript | Udemy | 2023 |
+| Siebel CRM Developer | EGAR | 2014 |
 
-## Contributions
+## GitHub stats
+
+<table>
+  <tr>
+    <td width="55%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gudzsv/gudzsv/output/stats-dark.svg">
+        <img alt="GitHub stats" src="https://raw.githubusercontent.com/gudzsv/gudzsv/output/stats-light.svg" width="100%">
+      </picture>
+    </td>
+    <td width="45%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gudzsv/gudzsv/output/top-langs-dark.svg">
+        <img alt="Top languages" src="https://raw.githubusercontent.com/gudzsv/gudzsv/output/top-langs-light.svg" width="100%">
+      </picture>
+    </td>
+  </tr>
+</table>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gudzsv/gudzsv/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gudzsv/gudzsv/output/github-snake.svg">
-  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/gudzsv/gudzsv/output/github-snake.svg">
+  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/gudzsv/gudzsv/output/github-snake.svg" width="100%">
 </picture>
 
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/serhii-hudzenko) · [Telegram](https://t.me/gudzsv)
+<sub>Stats and the contribution animation are generated daily by a GitHub Action in this repository.</sub>
