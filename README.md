@@ -23,9 +23,9 @@ I'm a Frontend Engineer with 11 years in software development. Today I work with
 
 <table>
   <tr>
-    <th width="33%">Frontend</th>
-    <th width="33%">Back end and cloud</th>
-    <th width="33%">Tools and enterprise</th>
+    <th width="300">Frontend</th>
+    <th width="300">Back end and cloud</th>
+    <th width="300">Tools and enterprise</th>
   </tr>
   <tr>
     <td align="center">
@@ -61,12 +61,13 @@ I'm a Frontend Engineer with 11 years in software development. Today I work with
 
 ## Experience
 
-| Role | Company | Period |
-|---|---|---|
-| Frontend Engineer | Areon Consulting | Sep 2026 – now |
-| Full Stack Engineer (contract) | Targetiva, US | Aug 2025 – Aug 2026 |
-| Full Stack Engineer | InHarmony.UA (non-profit) | Nov 2024 – Nov 2025 |
-| Oracle Siebel CRM Developer | Areon Consulting, OTP Bank | Sep 2015 – Aug 2026 |
+<table>
+    <tr><th width="330" align="left">Role</th><th width="330" align="left">Company</th><th width="240" align="left">Period</th></tr>
+    <tr><td>Frontend Engineer</td><td>Areon Consulting</td><td>Sep 2026 – now</td></tr>
+    <tr><td>Full Stack Engineer (contract)</td><td>Targetiva, US</td><td>Aug 2025 – Aug 2026</td></tr>
+    <tr><td>Full Stack Engineer</td><td>InHarmony.UA (non-profit)</td><td>Nov 2024 – Nov 2025</td></tr>
+    <tr><td>Oracle Siebel CRM Developer</td><td>Areon Consulting, OTP Bank</td><td>Sep 2015 – Aug 2026</td></tr>
+</table>
 
 Client code is private, so the live work is linked below. Full history: [LinkedIn](https://www.linkedin.com/in/serhii-hudzenko).
 
@@ -76,13 +77,14 @@ Client code is private, so the live work is linked below. Full history: [LinkedI
 <summary><b>Client projects (live)</b></summary>
 <br>
 
-| Project | What I did | Stack |
-|---|---|---|
-| [Nexa Events](https://nexaevents.com) | Multi-location SEO platform with 200+ pages for three US markets | Next.js, AWS, SSR/ISR, JSON-LD |
-| [Aleksei Chebeliuk](https://alekseichebeliuk.com) | E-commerce and personal brand platform | Stripe, Spotify API, Google Ads, HubSpot chatbot |
-| [VIP Expedited](https://vipexpedited.com) | WordPress site with custom plugins and an external CRM integration | WordPress (Astra), Figma |
-| [CALFIA Conference](https://calfiaconference.org) | Conference website; integrated registration and payments with promo codes | Authorize.Net |
-| [InHarmony.UA](https://inharmony.com.ua) | Donation platform for a humanitarian initiative | React, Next.js, Node.js, MongoDB, WayForPay |
+<table>
+    <tr><th width="230" align="left">Project</th><th width="430" align="left">What I did</th><th width="340" align="left">Stack</th></tr>
+    <tr><td><a href="https://nexaevents.com">Nexa Events</a></td><td>Multi-location SEO platform with 200+ pages for three US markets</td><td>Next.js, AWS, SSR/ISR, JSON-LD</td></tr>
+    <tr><td><a href="https://alekseichebeliuk.com">Aleksei Chebeliuk</a></td><td>E-commerce and personal brand platform</td><td>Stripe, Spotify API, Google Ads, HubSpot chatbot</td></tr>
+    <tr><td><a href="https://vipexpedited.com">VIP Expedited</a></td><td>WordPress site with custom plugins and an external CRM integration</td><td>WordPress (Astra), Figma</td></tr>
+    <tr><td><a href="https://calfiaconference.org">CALFIA Conference</a></td><td>Conference website; integrated registration and payments with promo codes</td><td>Authorize.Net</td></tr>
+    <tr><td><a href="https://inharmony.com.ua">InHarmony.UA</a></td><td>Donation platform for a humanitarian initiative</td><td>React, Next.js, Node.js, MongoDB, WayForPay</td></tr>
+</table>
 
 </details>
 
@@ -90,35 +92,37 @@ Client code is private, so the live work is linked below. Full history: [LinkedI
 <summary><b>Open source and study projects</b></summary>
 <br>
 
-| Project | What I did | Stack |
-|---|---|---|
-| [AquaTrack](https://github.com/gudzsv/h2o-experts-app) ([API](https://github.com/gudzsv/h2o-experts-server)) | Team lead of a water tracking app; [demo](https://h2o-experts-app.vercel.app/) | React, Node.js/Express, MongoDB, Google OAuth, Swagger |
-| [Learn Lingo](https://github.com/gudzsv/learn-lingo) | Language tutor catalog, built alone; [demo](https://learn-lingo-black.vercel.app/) | React, Firebase |
-| [Travel Trucks](https://github.com/gudzsv/travel-trucks) | Camper rental app, built alone; [demo](https://travel-trucks-amber-eta.vercel.app/) | React, Redux Toolkit |
+<table>
+    <tr><th width="230" align="left">Project</th><th width="430" align="left">What I did</th><th width="340" align="left">Stack</th></tr>
+    <tr><td><a href="https://github.com/gudzsv/h2o-experts-app">AquaTrack</a> (<a href="https://github.com/gudzsv/h2o-experts-server">API</a>)</td><td>Team lead of a water tracking app; <a href="https://h2o-experts-app.vercel.app/">demo</a></td><td>React, Node.js/Express, MongoDB, Google OAuth, Swagger</td></tr>
+    <tr><td><a href="https://github.com/gudzsv/learn-lingo">Learn Lingo</a></td><td>Language tutor catalog, built alone; <a href="https://learn-lingo-black.vercel.app/">demo</a></td><td>React, Firebase</td></tr>
+    <tr><td><a href="https://github.com/gudzsv/travel-trucks">Travel Trucks</a></td><td>Camper rental app, built alone; <a href="https://travel-trucks-amber-eta.vercel.app/">demo</a></td><td>React, Redux Toolkit</td></tr>
+</table>
 
 </details>
 
 ## Certifications
 
-| Certificate | Issuer | Year |
-|---|---|---|
-| Fullstack Developer (600+ hours) | GoIT | 2024 |
-| Front-End | EPAM Systems | 2024 |
-| Starting Your Career with AWS Cloud Specialization | Coursera | 2024 |
-| TypeScript | Udemy | 2023 |
-| Siebel CRM Developer | EGAR | 2014 |
+<table>
+    <tr><th width="560" align="left">Certificate</th><th width="240" align="left">Issuer</th><th width="100" align="left">Year</th></tr>
+    <tr><td>Fullstack Developer (600+ hours)</td><td>GoIT</td><td>2024</td></tr>
+    <tr><td>Front-End</td><td>EPAM Systems</td><td>2024</td></tr>
+    <tr><td>Starting Your Career with AWS Cloud Specialization</td><td>Coursera</td><td>2024</td></tr>
+    <tr><td>TypeScript</td><td>Udemy</td><td>2023</td></tr>
+    <tr><td>Siebel CRM Developer</td><td>EGAR</td><td>2014</td></tr>
+</table>
 
 ## GitHub stats
 
 <table>
   <tr>
-    <td width="55%">
+    <td width="500">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gudzsv/gudzsv/output/stats-dark.svg">
         <img alt="GitHub stats" src="https://raw.githubusercontent.com/gudzsv/gudzsv/output/stats-light.svg" width="100%">
       </picture>
     </td>
-    <td width="45%">
+    <td width="400">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gudzsv/gudzsv/output/top-langs-dark.svg">
         <img alt="Top languages" src="https://raw.githubusercontent.com/gudzsv/gudzsv/output/top-langs-light.svg" width="100%">
