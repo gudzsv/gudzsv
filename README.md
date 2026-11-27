@@ -23,9 +23,9 @@ I'm a Frontend Engineer with 11 years in software development. Today I work with
 
 <table>
   <tr>
-    <th width="300">Frontend</th>
-    <th width="300">Back end and cloud</th>
-    <th width="300">Tools and enterprise</th>
+    <th width="400">Frontend</th>
+    <th width="400">Back end and cloud</th>
+    <th width="400">Tools and enterprise</th>
   </tr>
   <tr>
     <td align="center">
@@ -62,7 +62,7 @@ I'm a Frontend Engineer with 11 years in software development. Today I work with
 ## Experience
 
 <table>
-    <tr><th width="330" align="left">Role</th><th width="330" align="left">Company</th><th width="240" align="left">Period</th></tr>
+    <tr><th width="440" align="left">Role</th><th width="440" align="left">Company</th><th width="320" align="left">Period</th></tr>
     <tr><td>Frontend Engineer</td><td>Areon Consulting</td><td>Sep 2026 – now</td></tr>
     <tr><td>Full Stack Engineer (contract)</td><td>Targetiva, US</td><td>Aug 2025 – Aug 2026</td></tr>
     <tr><td>Full Stack Engineer</td><td>InHarmony.UA (non-profit)</td><td>Nov 2024 – Nov 2025</td></tr>
@@ -78,7 +78,7 @@ Client code is private, so the live work is linked below. Full history: [LinkedI
 <br>
 
 <table>
-    <tr><th width="230" align="left">Project</th><th width="430" align="left">What I did</th><th width="340" align="left">Stack</th></tr>
+    <tr><th width="276" align="left">Project</th><th width="516" align="left">What I did</th><th width="408" align="left">Stack</th></tr>
     <tr><td><a href="https://nexaevents.com">Nexa Events</a></td><td>Multi-location SEO platform with 200+ pages for three US markets</td><td>Next.js, AWS, SSR/ISR, JSON-LD</td></tr>
     <tr><td><a href="https://alekseichebeliuk.com">Aleksei Chebeliuk</a></td><td>E-commerce and personal brand platform</td><td>Stripe, Spotify API, Google Ads, HubSpot chatbot</td></tr>
     <tr><td><a href="https://vipexpedited.com">VIP Expedited</a></td><td>WordPress site with custom plugins and an external CRM integration</td><td>WordPress (Astra), Figma</td></tr>
@@ -93,7 +93,7 @@ Client code is private, so the live work is linked below. Full history: [LinkedI
 <br>
 
 <table>
-    <tr><th width="230" align="left">Project</th><th width="430" align="left">What I did</th><th width="340" align="left">Stack</th></tr>
+    <tr><th width="276" align="left">Project</th><th width="516" align="left">What I did</th><th width="408" align="left">Stack</th></tr>
     <tr><td><a href="https://github.com/gudzsv/h2o-experts-app">AquaTrack</a> (<a href="https://github.com/gudzsv/h2o-experts-server">API</a>)</td><td>Team lead of a water tracking app; <a href="https://h2o-experts-app.vercel.app/">demo</a></td><td>React, Node.js/Express, MongoDB, Google OAuth, Swagger</td></tr>
     <tr><td><a href="https://github.com/gudzsv/learn-lingo">Learn Lingo</a></td><td>Language tutor catalog, built alone; <a href="https://learn-lingo-black.vercel.app/">demo</a></td><td>React, Firebase</td></tr>
     <tr><td><a href="https://github.com/gudzsv/travel-trucks">Travel Trucks</a></td><td>Camper rental app, built alone; <a href="https://travel-trucks-amber-eta.vercel.app/">demo</a></td><td>React, Redux Toolkit</td></tr>
@@ -104,7 +104,7 @@ Client code is private, so the live work is linked below. Full history: [LinkedI
 ## Certifications
 
 <table>
-    <tr><th width="560" align="left">Certificate</th><th width="240" align="left">Issuer</th><th width="100" align="left">Year</th></tr>
+    <tr><th width="747" align="left">Certificate</th><th width="320" align="left">Issuer</th><th width="133" align="left">Year</th></tr>
     <tr><td>Fullstack Developer (600+ hours)</td><td>GoIT</td><td>2024</td></tr>
     <tr><td>Front-End</td><td>EPAM Systems</td><td>2024</td></tr>
     <tr><td>Starting Your Career with AWS Cloud Specialization</td><td>Coursera</td><td>2024</td></tr>
@@ -116,13 +116,13 @@ Client code is private, so the live work is linked below. Full history: [LinkedI
 
 <table>
   <tr>
-    <td width="500">
+    <td width="667">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gudzsv/gudzsv/output/stats-dark.svg">
         <img alt="GitHub stats" src="https://raw.githubusercontent.com/gudzsv/gudzsv/output/stats-light.svg" width="100%">
       </picture>
     </td>
-    <td width="400">
+    <td width="533">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gudzsv/gudzsv/output/top-langs-dark.svg">
         <img alt="Top languages" src="https://raw.githubusercontent.com/gudzsv/gudzsv/output/top-langs-light.svg" width="100%">
